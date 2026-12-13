@@ -6,8 +6,8 @@
 [General]
 # Отправляем DNS-запросы через удаленный узел (#proxy),
 # чтобы при Redirect ControlD видел один и тот же IP для DNS-запроса и подключения.
-dns-server = https://dns.controld.com/{{{ResolverID}}}#proxy&no-h3
-fallback-dns-server = https://76.76.2.22/{{{ResolverID}}}#proxy&no-h3,https://76.76.10.22/{{{ResolverID}}}#proxy&no-h3
+dns-server = https://dns.controld.com/{{{ResolverID}}}#proxy
+fallback-dns-server = https://76.76.2.22/{{{ResolverID}}}#proxy,https://76.76.10.22/{{{ResolverID}}}#proxy
 
 # Shadowrocket сам запрашивает IP-адрес у ControlD и передаёт его прокси.
 # Пример: Если для Google AI в ControlD настроен Redirect через США,
