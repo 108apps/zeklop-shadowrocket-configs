@@ -1,0 +1,8 @@
+#!name=@108apps / ControlD (experimental)
+#!desc=Основной и резервный DNS через Control D (DoH, PROXY). Перед включением задайте ResolverID.
+#!arguments=ResolverID:RESOLVER_ID
+#!arguments-desc=ResolverID:Личный идентификатор https://dns.controld.com/******
+
+[General]
+dns-server = https://dns.controld.com/{{{ResolverID}}}#proxy
+fallback-dns-server = https://76.76.2.22/{{{ResolverID}}}#proxy,https://76.76.10.22/{{{ResolverID}}}#proxy
