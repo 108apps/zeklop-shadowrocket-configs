@@ -1,5 +1,5 @@
-#!name=@108apps / ControlD DoH w/Redirect
-#!desc=Обход региональных ограничений AI сервисов (experimental). Настройки Redirect внутри аккаунта ControlD. Перед включением задайте ResolverID.
+#!name=@108apps / ControlD DoH
+#!desc=Обход региональных ограничений AI сервисов. Список доменов внутри ControlD Redirect. Перед включением задайте ResolverID.
 #!arguments=ResolverID:RESOLVER_ID
 #!arguments-desc=ResolverID:Введите идентификатор https://dns.controld.com/XXXYYY
 
