@@ -3,6 +3,8 @@
 #!arguments=ResolverID:RESOLVER_ID
 #!arguments-desc=ResolverID:Личный идентификатор после https://dns.controld.com/ без адреса сервера и слеша.
 
+# Экспериментальный модуль Shadowrocket, стабильность работы не подтверждена.
+
 # В Control D выберите одну страну для Redirect доменов Google из [Rule], включая поддомены для DOMAIN-SUFFIX.
 # В Shadowrocket задайте ResolverID в параметрах модуля и используйте режим Config.
 # Если приложение не подставляет параметр в [Host], сделайте локальную копию модуля.
