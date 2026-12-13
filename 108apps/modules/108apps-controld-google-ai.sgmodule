@@ -1,4 +1,4 @@
-#!name=108apps — Control D Google AI
+#!name=@108apps / ControlD (Google AI, experimental)
 #!desc=Gemini и Antigravity через DIRECT. Перед включением задайте ResolverID и настройте Redirect в Control D.
 #!arguments=ResolverID:RESOLVER_ID
 #!arguments-desc=ResolverID:Личный идентификатор после https://dns.controld.com/ без адреса сервера и слеша.
