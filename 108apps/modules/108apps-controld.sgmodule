@@ -1,7 +1,7 @@
-#!name=@108apps / ControlD (experimental)
-#!desc=Основной и резервный DNS через ControlD (DoH, PROXY) с поддержкой Redirect. Перед включением задайте ResolverID.
+#!name=@108apps / ControlD DoH w/Redirect
+#!desc=Обход региональных ограничений AI сервисов (experimental). Настройки Redirect внутри аккаунта ControlD. Перед включением задайте ResolverID.
 #!arguments=ResolverID:RESOLVER_ID
-#!arguments-desc=ResolverID:Введите только идентификатор https://dns.controld.com/XXXYYY без полного URL.
+#!arguments-desc=ResolverID:Введите идентификатор https://dns.controld.com/XXXYYY
 
 [General]
 # Отправляем DNS-запросы через удаленный узел (#proxy),
@@ -11,5 +11,5 @@ fallback-dns-server = https://76.76.2.22/{{{ResolverID}}}#proxy,https://76.76.10
 
 # Shadowrocket сам запрашивает IP-адрес у ControlD и передаёт его прокси.
 # Пример: Если для Google AI в ControlD настроен Redirect через США,
-# сервис видит американский IP, даже если удаленный узел находится в Нидерландах.
+# Google AI видит американский IP, даже если удаленный узел находится в Нидерландах.
 always-ip-address = true
