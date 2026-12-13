@@ -6,3 +6,7 @@
 [General]
 dns-server = https://dns.controld.com/{{{ResolverID}}}#proxy
 fallback-dns-server = https://76.76.2.22/{{{ResolverID}}}#proxy,https://76.76.10.22/{{{ResolverID}}}#proxy
+
+# Shadowrocket передаёт прокси IP-адрес, полученный от ControlD.
+# При Redirect через США сайт видит американский IP, даже если прокси в Германии.
+always-ip-address = true
